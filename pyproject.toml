@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-lab4"
+version = "1.0.0"
+description = "Алгоритмический мини-пакет для лабораторной работы 4"
+readme = "README.md"
+requires-python = ">=3.12"
+
+[tool.setuptools]
+packages = ["lab4"]
+package-dir = {lab4 = "src"}
